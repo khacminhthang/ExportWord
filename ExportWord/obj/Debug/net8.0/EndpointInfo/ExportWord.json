@@ -1,0 +1,46 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ExportWord",
+    "version": "1.0"
+  },
+  "paths": {
+    "/DocxExport/create-docx": {
+      "get": {
+        "tags": [
+          "DocxExport"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/MiniWordExport/export-report-miniword": {
+      "get": {
+        "tags": [
+          "MiniWordExport"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/OpenXmlExport/create-openxml": {
+      "get": {
+        "tags": [
+          "OpenXmlExport"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

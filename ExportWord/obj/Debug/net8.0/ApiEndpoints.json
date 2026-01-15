@@ -1,0 +1,32 @@
+[
+  {
+    "ContainingType": "DocxExport.Controllers.DocxExportController",
+    "Method": "CreateWithDocX",
+    "RelativePath": "DocxExport/create-docx",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MiniWordExport.Controllers.MiniWordExportController",
+    "Method": "ExportReport",
+    "RelativePath": "MiniWordExport/export-report-miniword",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "OpenXmlExport.Controllers.OpenXmlExportController",
+    "Method": "CreateDoc",
+    "RelativePath": "OpenXmlExport/create-openxml",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

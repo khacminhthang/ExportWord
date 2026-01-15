@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|c:\\users\\khacm\\desktop\\t\u00EDch h\u1EE3p d\u1EEF li\u1EC7u vnptenterprise\\be_tichhop\\thdl\\exportword\\exportword\\controllers\\docxexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|solutionrelative:exportword\\controllers\\docxexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|c:\\users\\khacm\\desktop\\t\u00EDch h\u1EE3p d\u1EEF li\u1EC7u vnptenterprise\\be_tichhop\\thdl\\exportword\\exportword\\controllers\\miniwordexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|solutionrelative:exportword\\controllers\\miniwordexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|c:\\users\\khacm\\desktop\\t\u00EDch h\u1EE3p d\u1EEF li\u1EC7u vnptenterprise\\be_tichhop\\thdl\\exportword\\exportword\\controllers\\openxmlexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2433A5-C7FA-4C6D-AB11-C4CA5AB44D91}|ExportWord\\ExportWord.csproj|solutionrelative:exportword\\controllers\\openxmlexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocxExportController.cs",
+              "DocumentMoniker": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\DocxExportController.cs",
+              "RelativeDocumentMoniker": "ExportWord\\Controllers\\DocxExportController.cs",
+              "ToolTip": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\DocxExportController.cs",
+              "RelativeToolTip": "ExportWord\\Controllers\\DocxExportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T03:02:10.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiniWordExportController.cs",
+              "DocumentMoniker": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\MiniWordExportController.cs",
+              "RelativeDocumentMoniker": "ExportWord\\Controllers\\MiniWordExportController.cs",
+              "ToolTip": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\MiniWordExportController.cs",
+              "RelativeToolTip": "ExportWord\\Controllers\\MiniWordExportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:59:07.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpenXmlExportController.cs",
+              "DocumentMoniker": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\OpenXmlExportController.cs",
+              "RelativeDocumentMoniker": "ExportWord\\Controllers\\OpenXmlExportController.cs",
+              "ToolTip": "C:\\Users\\khacm\\Desktop\\T\u00EDch H\u1EE3p d\u1EEF li\u1EC7u VNPTEnterprise\\BE_TICHHOP\\thdl\\ExportWord\\ExportWord\\Controllers\\OpenXmlExportController.cs",
+              "RelativeToolTip": "ExportWord\\Controllers\\OpenXmlExportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T02:34:46.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
